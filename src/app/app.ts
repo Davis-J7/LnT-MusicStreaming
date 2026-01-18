@@ -1,12 +1,22 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { NavbarComponent } from './components/navbar/navbar';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  standalone: true,
+  imports: [RouterOutlet, NavbarComponent],
+  template: `
+    <app-navbar></app-navbar>
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+  `,
+  styles: [`
+    .content { padding: 20px; }
+  `]
 })
-export class App {
-  protected readonly title = signal('music-stream-app');
+// Ensure this class name is 'AppComponent'
+export class AppComponent {
+  title = 'music-stream-app';
 }

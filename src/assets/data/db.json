@@ -1,0 +1,8 @@
+{
+  "songs": [
+    { "id": 1, "name": "Song A", "artistId": 101, "url": "assets/audio/song1.mp3", "genre": "Pop" },
+    { "id": 2, "name": "Song B", "artistId": 102, "url": "assets/audio/song2.mp3", "genre": "Rock" }
+  ],
+  "artists": [],
+  "playlists": []
+}
